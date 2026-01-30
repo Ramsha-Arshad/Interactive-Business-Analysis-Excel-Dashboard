@@ -34,7 +34,7 @@ Dynamic slicers allow users to filter by **time frame, store, month, and product
 ## 🖥️ Dashboard Views
 
 ### 1️⃣ Time & Revenue Performance Dashboard
-<img src="Dashboard01.jpeg" alt="Time Analysis Dashboard" width="1500">
+<img src="Dash-01-Time-Frame.jpeg" alt="Time Analysis Dashboard" width="1800">
 
 **Highlights:**
 - Quarterly revenue vs average performance  
@@ -47,7 +47,7 @@ Dynamic slicers allow users to filter by **time frame, store, month, and product
 ---
 
 ### 2️⃣ Store Performance Dashboard
-<img src="Dashboard02.jpeg" alt="Store Performance Dashboard" width="1500">
+<img src="Dash-02-Store.jpeg" alt="Store Performance Dashboard" width="1800">
 
 This view answers the big question: **Which stores are winning?**
 
@@ -64,7 +64,7 @@ Monthly filters make it easy to pinpoint **when and where performance gaps occur
 ---
 
 ### 3️⃣ Profit & Customer Analysis Dashboard
-<img src="Dashboard03.jpeg" alt="Profit Analysis Dashboard" width="1500">
+<img src="Dash-03-Profit-View.jpeg" alt="Profit Analysis Dashboard" width="1800">
 
 This dashboard reveals **what’s really driving profitability**:
 
